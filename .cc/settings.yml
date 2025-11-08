@@ -1,0 +1,9 @@
+settings:
+  languages: python
+tests:
+  test-1:
+    name: First test
+    type: "io"
+    setup-command: ""
+    input: "Hi there!"
+    output: "Hi there!"
